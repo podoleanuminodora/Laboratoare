@@ -1,10 +1,10 @@
 # Proiect PAW
 
 ## Calculul variantei
--Numele de familie: Podoleanu
--Numărul de litere: L = 9
--V = 9 mod 4 = 1
--Varianta: V1
+- Numele de familie: Podoleanu
+- Numărul de litere: L = 9
+- V = 9 mod 4 = 1
+- Varianta: V1
 
 ## Date student
 - Nume: Podoleanu Minodora-Elena
